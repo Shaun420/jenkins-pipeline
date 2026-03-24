@@ -9,7 +9,7 @@ pipeline {
         stage('Deploy') {
             steps {
                 sh 'docker rm -f my-running-app || true'
-                sh 'docker run -d -p 3000:3000 --name my-running-app --network cicd-net simple-node-app:latest'
+                sh 'docker run -d -p 4000:3000 --name my-running-app --network cicd-net simple-node-app:latest'
             }
         }
     }
